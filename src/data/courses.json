@@ -1,0 +1,1060 @@
+{
+  "courses": [
+    {
+      "id": "c1a2b3c4-d5e6-7890-abcd-ef1234567801",
+      "title": "Python for AI & Machine Learning",
+      "description": "Master Python from scratch and build a solid foundation for AI and ML. Learn NumPy, Pandas, Matplotlib, and Scikit-learn with hands-on projects tailored for Indian students entering the AI industry.",
+      "price": 5999,
+      "instructor_id": "i1a2b3c4-d5e6-7890-abcd-ef1234567891",
+      "instructor_name": "Arjun Sharma",
+      "duration": "6 weeks",
+      "level": "beginner",
+      "thumbnail": "https://placehold.co/640x360/6366f1/ffffff?text=Python+for+AI",
+      "students_enrolled": 8420,
+      "lessons": [
+        {
+          "id": "l1a00001-0000-0000-0000-000000000001",
+          "course_id": "c1a2b3c4-d5e6-7890-abcd-ef1234567801",
+          "title": "Python Basics & Environment Setup",
+          "description": "Install Python, set up virtual environments, and write your first Python script for data science.",
+          "video_url": "https://videos.medhify.in/placeholder/python-basics.mp4",
+          "duration_minutes": 42,
+          "order_index": 1
+        },
+        {
+          "id": "l1a00001-0000-0000-0000-000000000002",
+          "course_id": "c1a2b3c4-d5e6-7890-abcd-ef1234567801",
+          "title": "NumPy for Numerical Computing",
+          "description": "Master arrays, vectorized operations, and matrix math — the backbone of every ML algorithm.",
+          "video_url": "https://videos.medhify.in/placeholder/numpy-intro.mp4",
+          "duration_minutes": 55,
+          "order_index": 2
+        },
+        {
+          "id": "l1a00001-0000-0000-0000-000000000003",
+          "course_id": "c1a2b3c4-d5e6-7890-abcd-ef1234567801",
+          "title": "Pandas for Data Manipulation",
+          "description": "Load, clean, merge, and explore datasets using DataFrames with real-world Indian census data.",
+          "video_url": "https://videos.medhify.in/placeholder/pandas-intro.mp4",
+          "duration_minutes": 60,
+          "order_index": 3
+        },
+        {
+          "id": "l1a00001-0000-0000-0000-000000000004",
+          "course_id": "c1a2b3c4-d5e6-7890-abcd-ef1234567801",
+          "title": "Data Visualisation with Matplotlib & Seaborn",
+          "description": "Create insightful charts, heatmaps, and dashboards to communicate data stories effectively.",
+          "video_url": "https://videos.medhify.in/placeholder/matplotlib.mp4",
+          "duration_minutes": 48,
+          "order_index": 4
+        },
+        {
+          "id": "l1a00001-0000-0000-0000-000000000005",
+          "course_id": "c1a2b3c4-d5e6-7890-abcd-ef1234567801",
+          "title": "Scikit-learn: Your First ML Model",
+          "description": "Train a linear regression and decision tree model end-to-end, from raw data to evaluation metrics.",
+          "video_url": "https://videos.medhify.in/placeholder/sklearn-basics.mp4",
+          "duration_minutes": 65,
+          "order_index": 5
+        },
+        {
+          "id": "l1a00001-0000-0000-0000-000000000006",
+          "course_id": "c1a2b3c4-d5e6-7890-abcd-ef1234567801",
+          "title": "Capstone Project: Predicting House Prices",
+          "description": "Build and deploy a complete regression pipeline on Bengaluru house prices data.",
+          "video_url": "https://videos.medhify.in/placeholder/python-capstone.mp4",
+          "duration_minutes": 80,
+          "order_index": 6
+        }
+      ]
+    },
+    {
+      "id": "c1a2b3c4-d5e6-7890-abcd-ef1234567802",
+      "title": "Deep Learning Fundamentals",
+      "description": "Demystify neural networks from perceptrons to convolutional and recurrent architectures. Build and train models using TensorFlow and Keras with GPU-accelerated exercises.",
+      "price": 8999,
+      "instructor_id": "i1a2b3c4-d5e6-7890-abcd-ef1234567892",
+      "instructor_name": "Priya Nair",
+      "duration": "8 weeks",
+      "level": "intermediate",
+      "thumbnail": "https://placehold.co/640x360/8b5cf6/ffffff?text=Deep+Learning",
+      "students_enrolled": 5130,
+      "lessons": [
+        {
+          "id": "l1a00002-0000-0000-0000-000000000001",
+          "course_id": "c1a2b3c4-d5e6-7890-abcd-ef1234567802",
+          "title": "Neurons, Layers & Activation Functions",
+          "description": "Understand how biological neurons inspired artificial ones and why activation functions matter.",
+          "video_url": "https://videos.medhify.in/placeholder/dl-neurons.mp4",
+          "duration_minutes": 50,
+          "order_index": 1
+        },
+        {
+          "id": "l1a00002-0000-0000-0000-000000000002",
+          "course_id": "c1a2b3c4-d5e6-7890-abcd-ef1234567802",
+          "title": "Backpropagation & Gradient Descent",
+          "description": "Walk through the maths of how networks learn, then verify intuition with NumPy code.",
+          "video_url": "https://videos.medhify.in/placeholder/dl-backprop.mp4",
+          "duration_minutes": 70,
+          "order_index": 2
+        },
+        {
+          "id": "l1a00002-0000-0000-0000-000000000003",
+          "course_id": "c1a2b3c4-d5e6-7890-abcd-ef1234567802",
+          "title": "Building Models with Keras",
+          "description": "Use Keras Sequential and Functional APIs to rapidly prototype deep learning models.",
+          "video_url": "https://videos.medhify.in/placeholder/dl-keras.mp4",
+          "duration_minutes": 55,
+          "order_index": 3
+        },
+        {
+          "id": "l1a00002-0000-0000-0000-000000000004",
+          "course_id": "c1a2b3c4-d5e6-7890-abcd-ef1234567802",
+          "title": "Convolutional Neural Networks",
+          "description": "Learn how CNNs extract spatial features and build an image classifier from scratch.",
+          "video_url": "https://videos.medhify.in/placeholder/dl-cnn.mp4",
+          "duration_minutes": 75,
+          "order_index": 4
+        },
+        {
+          "id": "l1a00002-0000-0000-0000-000000000005",
+          "course_id": "c1a2b3c4-d5e6-7890-abcd-ef1234567802",
+          "title": "Recurrent Networks & LSTMs",
+          "description": "Model sequential data — stock prices, text — with RNNs and understand vanishing gradients.",
+          "video_url": "https://videos.medhify.in/placeholder/dl-rnn.mp4",
+          "duration_minutes": 68,
+          "order_index": 5
+        },
+        {
+          "id": "l1a00002-0000-0000-0000-000000000006",
+          "course_id": "c1a2b3c4-d5e6-7890-abcd-ef1234567802",
+          "title": "Regularisation, Dropout & Batch Norm",
+          "description": "Techniques to prevent overfitting and speed up training in real-world production models.",
+          "video_url": "https://videos.medhify.in/placeholder/dl-regularisation.mp4",
+          "duration_minutes": 52,
+          "order_index": 6
+        },
+        {
+          "id": "l1a00002-0000-0000-0000-000000000007",
+          "course_id": "c1a2b3c4-d5e6-7890-abcd-ef1234567802",
+          "title": "Capstone: Handwritten Digit Recogniser",
+          "description": "Train a CNN on MNIST, export it, and serve predictions via a Flask API.",
+          "video_url": "https://videos.medhify.in/placeholder/dl-capstone.mp4",
+          "duration_minutes": 90,
+          "order_index": 7
+        }
+      ]
+    },
+    {
+      "id": "c1a2b3c4-d5e6-7890-abcd-ef1234567803",
+      "title": "Natural Language Processing with Python",
+      "description": "Process, analyse, and generate human language using spaCy, NLTK, and Hugging Face Transformers. Build sentiment analysis, text classification, and named-entity recognition pipelines.",
+      "price": 9499,
+      "instructor_id": "i1a2b3c4-d5e6-7890-abcd-ef1234567893",
+      "instructor_name": "Rohan Mehta",
+      "duration": "7 weeks",
+      "level": "intermediate",
+      "thumbnail": "https://placehold.co/640x360/ec4899/ffffff?text=NLP",
+      "students_enrolled": 4280,
+      "lessons": [
+        {
+          "id": "l1a00003-0000-0000-0000-000000000001",
+          "course_id": "c1a2b3c4-d5e6-7890-abcd-ef1234567803",
+          "title": "Text Preprocessing & Tokenisation",
+          "description": "Clean raw text, tokenise, remove stopwords, and apply stemming/lemmatisation at scale.",
+          "video_url": "https://videos.medhify.in/placeholder/nlp-preprocessing.mp4",
+          "duration_minutes": 45,
+          "order_index": 1
+        },
+        {
+          "id": "l1a00003-0000-0000-0000-000000000002",
+          "course_id": "c1a2b3c4-d5e6-7890-abcd-ef1234567803",
+          "title": "Word Embeddings: Word2Vec & GloVe",
+          "description": "Represent words as dense vectors and explore semantic relationships in embedding space.",
+          "video_url": "https://videos.medhify.in/placeholder/nlp-embeddings.mp4",
+          "duration_minutes": 60,
+          "order_index": 2
+        },
+        {
+          "id": "l1a00003-0000-0000-0000-000000000003",
+          "course_id": "c1a2b3c4-d5e6-7890-abcd-ef1234567803",
+          "title": "Sentiment Analysis from Scratch",
+          "description": "Build a sentiment classifier on IMDB reviews using TF-IDF + Logistic Regression, then compare with BERT.",
+          "video_url": "https://videos.medhify.in/placeholder/nlp-sentiment.mp4",
+          "duration_minutes": 65,
+          "order_index": 3
+        },
+        {
+          "id": "l1a00003-0000-0000-0000-000000000004",
+          "course_id": "c1a2b3c4-d5e6-7890-abcd-ef1234567803",
+          "title": "Named Entity Recognition with spaCy",
+          "description": "Extract persons, organisations, and locations from news articles automatically.",
+          "video_url": "https://videos.medhify.in/placeholder/nlp-ner.mp4",
+          "duration_minutes": 50,
+          "order_index": 4
+        },
+        {
+          "id": "l1a00003-0000-0000-0000-000000000005",
+          "course_id": "c1a2b3c4-d5e6-7890-abcd-ef1234567803",
+          "title": "Fine-tuning BERT for Text Classification",
+          "description": "Use Hugging Face Transformers to fine-tune a pre-trained BERT model on a custom dataset.",
+          "video_url": "https://videos.medhify.in/placeholder/nlp-bert.mp4",
+          "duration_minutes": 80,
+          "order_index": 5
+        },
+        {
+          "id": "l1a00003-0000-0000-0000-000000000006",
+          "course_id": "c1a2b3c4-d5e6-7890-abcd-ef1234567803",
+          "title": "Capstone: News Category Classifier",
+          "description": "Classify Hindi and English news headlines using a multilingual BERT model.",
+          "video_url": "https://videos.medhify.in/placeholder/nlp-capstone.mp4",
+          "duration_minutes": 85,
+          "order_index": 6
+        }
+      ]
+    },
+    {
+      "id": "c1a2b3c4-d5e6-7890-abcd-ef1234567804",
+      "title": "Computer Vision with PyTorch",
+      "description": "Build state-of-the-art vision systems using PyTorch. Cover object detection, image segmentation, transfer learning, and real-time inference on edge devices. Ideal for robotics and autonomous vehicle enthusiasts.",
+      "price": 10999,
+      "instructor_id": "i1a2b3c4-d5e6-7890-abcd-ef1234567894",
+      "instructor_name": "Divya Krishnamurthy",
+      "duration": "8 weeks",
+      "level": "advanced",
+      "thumbnail": "https://placehold.co/640x360/f59e0b/ffffff?text=Computer+Vision",
+      "students_enrolled": 3190,
+      "lessons": [
+        {
+          "id": "l1a00004-0000-0000-0000-000000000001",
+          "course_id": "c1a2b3c4-d5e6-7890-abcd-ef1234567804",
+          "title": "PyTorch Tensors & Autograd",
+          "description": "Understand PyTorch's dynamic computation graph and how gradients flow through operations.",
+          "video_url": "https://videos.medhify.in/placeholder/cv-pytorch-basics.mp4",
+          "duration_minutes": 55,
+          "order_index": 1
+        },
+        {
+          "id": "l1a00004-0000-0000-0000-000000000002",
+          "course_id": "c1a2b3c4-d5e6-7890-abcd-ef1234567804",
+          "title": "Image Classification with ResNet",
+          "description": "Fine-tune ResNet-50 on a custom plant disease dataset from Kaggle.",
+          "video_url": "https://videos.medhify.in/placeholder/cv-resnet.mp4",
+          "duration_minutes": 70,
+          "order_index": 2
+        },
+        {
+          "id": "l1a00004-0000-0000-0000-000000000003",
+          "course_id": "c1a2b3c4-d5e6-7890-abcd-ef1234567804",
+          "title": "Object Detection with YOLO",
+          "description": "Run real-time object detection and understand anchor boxes, IoU, and NMS.",
+          "video_url": "https://videos.medhify.in/placeholder/cv-yolo.mp4",
+          "duration_minutes": 80,
+          "order_index": 3
+        },
+        {
+          "id": "l1a00004-0000-0000-0000-000000000004",
+          "course_id": "c1a2b3c4-d5e6-7890-abcd-ef1234567804",
+          "title": "Semantic Segmentation with U-Net",
+          "description": "Segment medical images pixel-by-pixel using U-Net architecture.",
+          "video_url": "https://videos.medhify.in/placeholder/cv-unet.mp4",
+          "duration_minutes": 75,
+          "order_index": 4
+        },
+        {
+          "id": "l1a00004-0000-0000-0000-000000000005",
+          "course_id": "c1a2b3c4-d5e6-7890-abcd-ef1234567804",
+          "title": "Data Augmentation & Transfer Learning",
+          "description": "Maximise limited labelled data with augmentation strategies and leverage pre-trained weights.",
+          "video_url": "https://videos.medhify.in/placeholder/cv-augmentation.mp4",
+          "duration_minutes": 58,
+          "order_index": 5
+        },
+        {
+          "id": "l1a00004-0000-0000-0000-000000000006",
+          "course_id": "c1a2b3c4-d5e6-7890-abcd-ef1234567804",
+          "title": "Deploying Vision Models on Raspberry Pi",
+          "description": "Export models to ONNX and run inference on edge hardware for IoT applications.",
+          "video_url": "https://videos.medhify.in/placeholder/cv-edge.mp4",
+          "duration_minutes": 65,
+          "order_index": 6
+        },
+        {
+          "id": "l1a00004-0000-0000-0000-000000000007",
+          "course_id": "c1a2b3c4-d5e6-7890-abcd-ef1234567804",
+          "title": "Capstone: Crop Disease Detection App",
+          "description": "Build a mobile-friendly web app that identifies crop diseases from smartphone photos.",
+          "video_url": "https://videos.medhify.in/placeholder/cv-capstone.mp4",
+          "duration_minutes": 95,
+          "order_index": 7
+        }
+      ]
+    },
+    {
+      "id": "c1a2b3c4-d5e6-7890-abcd-ef1234567805",
+      "title": "Data Science with Python",
+      "description": "Go from raw data to actionable insights using the complete data science workflow — EDA, feature engineering, statistical testing, and machine learning. Built around real Indian datasets from NITI Aayog, NSSO, and more.",
+      "price": 6999,
+      "instructor_id": "i1a2b3c4-d5e6-7890-abcd-ef1234567895",
+      "instructor_name": "Sneha Iyer",
+      "duration": "5 weeks",
+      "level": "beginner",
+      "thumbnail": "https://placehold.co/640x360/10b981/ffffff?text=Data+Science",
+      "students_enrolled": 9870,
+      "lessons": [
+        {
+          "id": "l1a00005-0000-0000-0000-000000000001",
+          "course_id": "c1a2b3c4-d5e6-7890-abcd-ef1234567805",
+          "title": "Exploratory Data Analysis (EDA)",
+          "description": "Develop an EDA methodology and uncover hidden patterns in government employment data.",
+          "video_url": "https://videos.medhify.in/placeholder/ds-eda.mp4",
+          "duration_minutes": 60,
+          "order_index": 1
+        },
+        {
+          "id": "l1a00005-0000-0000-0000-000000000002",
+          "course_id": "c1a2b3c4-d5e6-7890-abcd-ef1234567805",
+          "title": "Statistical Inference & Hypothesis Testing",
+          "description": "Apply t-tests, chi-square, and ANOVA to draw statistically valid conclusions from samples.",
+          "video_url": "https://videos.medhify.in/placeholder/ds-stats.mp4",
+          "duration_minutes": 55,
+          "order_index": 2
+        },
+        {
+          "id": "l1a00005-0000-0000-0000-000000000003",
+          "course_id": "c1a2b3c4-d5e6-7890-abcd-ef1234567805",
+          "title": "Feature Engineering",
+          "description": "Create and select features that dramatically improve model performance using domain knowledge.",
+          "video_url": "https://videos.medhify.in/placeholder/ds-features.mp4",
+          "duration_minutes": 65,
+          "order_index": 3
+        },
+        {
+          "id": "l1a00005-0000-0000-0000-000000000004",
+          "course_id": "c1a2b3c4-d5e6-7890-abcd-ef1234567805",
+          "title": "Classification Algorithms Deep Dive",
+          "description": "Compare SVM, Random Forest, XGBoost, and LightGBM on a credit risk dataset.",
+          "video_url": "https://videos.medhify.in/placeholder/ds-classification.mp4",
+          "duration_minutes": 72,
+          "order_index": 4
+        },
+        {
+          "id": "l1a00005-0000-0000-0000-000000000005",
+          "course_id": "c1a2b3c4-d5e6-7890-abcd-ef1234567805",
+          "title": "Model Evaluation & Tuning",
+          "description": "Use cross-validation, confusion matrices, ROC-AUC, and Optuna for hyperparameter search.",
+          "video_url": "https://videos.medhify.in/placeholder/ds-evaluation.mp4",
+          "duration_minutes": 58,
+          "order_index": 5
+        },
+        {
+          "id": "l1a00005-0000-0000-0000-000000000006",
+          "course_id": "c1a2b3c4-d5e6-7890-abcd-ef1234567805",
+          "title": "Capstone: IPL Match Outcome Predictor",
+          "description": "Predict IPL match winners using historical ball-by-ball data and ensemble methods.",
+          "video_url": "https://videos.medhify.in/placeholder/ds-capstone.mp4",
+          "duration_minutes": 88,
+          "order_index": 6
+        }
+      ]
+    },
+    {
+      "id": "c1a2b3c4-d5e6-7890-abcd-ef1234567806",
+      "title": "LLMs & Prompt Engineering",
+      "description": "Master the art of working with large language models. Learn advanced prompting techniques, chain-of-thought reasoning, RAG pipelines, and how to build production-grade LLM applications using Claude, GPT-4, and open-source models.",
+      "price": 7499,
+      "instructor_id": "i1a2b3c4-d5e6-7890-abcd-ef1234567896",
+      "instructor_name": "Karthik Subramaniam",
+      "duration": "4 weeks",
+      "level": "beginner",
+      "thumbnail": "https://placehold.co/640x360/3b82f6/ffffff?text=LLMs+%26+Prompting",
+      "students_enrolled": 12650,
+      "lessons": [
+        {
+          "id": "l1a00006-0000-0000-0000-000000000001",
+          "course_id": "c1a2b3c4-d5e6-7890-abcd-ef1234567806",
+          "title": "How LLMs Work: Tokens, Context & Attention",
+          "description": "Understand transformer architecture intuitively — what tokens are, how context windows work, and why models hallucinate.",
+          "video_url": "https://videos.medhify.in/placeholder/llm-how-they-work.mp4",
+          "duration_minutes": 50,
+          "order_index": 1
+        },
+        {
+          "id": "l1a00006-0000-0000-0000-000000000002",
+          "course_id": "c1a2b3c4-d5e6-7890-abcd-ef1234567806",
+          "title": "Zero-Shot, Few-Shot & Chain-of-Thought Prompting",
+          "description": "Systematically improve LLM output quality using structured prompting strategies with real examples.",
+          "video_url": "https://videos.medhify.in/placeholder/llm-prompting.mp4",
+          "duration_minutes": 65,
+          "order_index": 2
+        },
+        {
+          "id": "l1a00006-0000-0000-0000-000000000003",
+          "course_id": "c1a2b3c4-d5e6-7890-abcd-ef1234567806",
+          "title": "Retrieval-Augmented Generation (RAG)",
+          "description": "Build a RAG pipeline with FAISS and LangChain to let LLMs answer questions over your own documents.",
+          "video_url": "https://videos.medhify.in/placeholder/llm-rag.mp4",
+          "duration_minutes": 80,
+          "order_index": 3
+        },
+        {
+          "id": "l1a00006-0000-0000-0000-000000000004",
+          "course_id": "c1a2b3c4-d5e6-7890-abcd-ef1234567806",
+          "title": "Function Calling & Structured Output",
+          "description": "Force LLMs to return JSON and invoke external APIs — the key to agentic AI applications.",
+          "video_url": "https://videos.medhify.in/placeholder/llm-function-calling.mp4",
+          "duration_minutes": 60,
+          "order_index": 4
+        },
+        {
+          "id": "l1a00006-0000-0000-0000-000000000005",
+          "course_id": "c1a2b3c4-d5e6-7890-abcd-ef1234567806",
+          "title": "Open-Source LLMs with Ollama",
+          "description": "Run Llama 3, Mistral, and Gemma locally for free using Ollama — no API costs.",
+          "video_url": "https://videos.medhify.in/placeholder/llm-ollama.mp4",
+          "duration_minutes": 55,
+          "order_index": 5
+        },
+        {
+          "id": "l1a00006-0000-0000-0000-000000000006",
+          "course_id": "c1a2b3c4-d5e6-7890-abcd-ef1234567806",
+          "title": "Capstone: AI Study Assistant for UPSC",
+          "description": "Build a RAG-powered chatbot that answers UPSC questions from NCERT books.",
+          "video_url": "https://videos.medhify.in/placeholder/llm-capstone.mp4",
+          "duration_minutes": 90,
+          "order_index": 6
+        }
+      ]
+    },
+    {
+      "id": "c1a2b3c4-d5e6-7890-abcd-ef1234567807",
+      "title": "Building AI Chatbots",
+      "description": "Design and deploy conversational AI across WhatsApp, Telegram, and the web. Cover intent classification, dialogue management, memory, multi-turn conversations, and integration with Indian payment gateways.",
+      "price": 8499,
+      "instructor_id": "i1a2b3c4-d5e6-7890-abcd-ef1234567897",
+      "instructor_name": "Ananya Pillai",
+      "duration": "5 weeks",
+      "level": "intermediate",
+      "thumbnail": "https://placehold.co/640x360/06b6d4/ffffff?text=AI+Chatbots",
+      "students_enrolled": 6740,
+      "lessons": [
+        {
+          "id": "l1a00007-0000-0000-0000-000000000001",
+          "course_id": "c1a2b3c4-d5e6-7890-abcd-ef1234567807",
+          "title": "Chatbot Architecture Patterns",
+          "description": "Rule-based, retrieval, and generative chatbot architectures — when to use which.",
+          "video_url": "https://videos.medhify.in/placeholder/chatbot-architecture.mp4",
+          "duration_minutes": 40,
+          "order_index": 1
+        },
+        {
+          "id": "l1a00007-0000-0000-0000-000000000002",
+          "course_id": "c1a2b3c4-d5e6-7890-abcd-ef1234567807",
+          "title": "Intent Recognition with Rasa NLU",
+          "description": "Train Rasa to understand user intents from natural language utterances.",
+          "video_url": "https://videos.medhify.in/placeholder/chatbot-rasa.mp4",
+          "duration_minutes": 70,
+          "order_index": 2
+        },
+        {
+          "id": "l1a00007-0000-0000-0000-000000000003",
+          "course_id": "c1a2b3c4-d5e6-7890-abcd-ef1234567807",
+          "title": "Dialogue Management & Conversation Memory",
+          "description": "Maintain context across turns using slot-filling and LangChain memory modules.",
+          "video_url": "https://videos.medhify.in/placeholder/chatbot-memory.mp4",
+          "duration_minutes": 65,
+          "order_index": 3
+        },
+        {
+          "id": "l1a00007-0000-0000-0000-000000000004",
+          "course_id": "c1a2b3c4-d5e6-7890-abcd-ef1234567807",
+          "title": "WhatsApp Business API Integration",
+          "description": "Deploy your chatbot on WhatsApp using Twilio and handle message webhooks.",
+          "video_url": "https://videos.medhify.in/placeholder/chatbot-whatsapp.mp4",
+          "duration_minutes": 75,
+          "order_index": 4
+        },
+        {
+          "id": "l1a00007-0000-0000-0000-000000000005",
+          "course_id": "c1a2b3c4-d5e6-7890-abcd-ef1234567807",
+          "title": "Multilingual Chatbots for India",
+          "description": "Support Hindi, Tamil, and Telugu with IndicBERT and language detection.",
+          "video_url": "https://videos.medhify.in/placeholder/chatbot-multilingual.mp4",
+          "duration_minutes": 60,
+          "order_index": 5
+        },
+        {
+          "id": "l1a00007-0000-0000-0000-000000000006",
+          "course_id": "c1a2b3c4-d5e6-7890-abcd-ef1234567807",
+          "title": "Capstone: Customer Support Bot for E-commerce",
+          "description": "Build a full-stack support chatbot for an Indian e-commerce store with order tracking.",
+          "video_url": "https://videos.medhify.in/placeholder/chatbot-capstone.mp4",
+          "duration_minutes": 95,
+          "order_index": 6
+        }
+      ]
+    },
+    {
+      "id": "c1a2b3c4-d5e6-7890-abcd-ef1234567808",
+      "title": "Time Series Forecasting",
+      "description": "Predict the future from historical data using classical (ARIMA, ETS) and modern (Prophet, LSTM, N-BEATS) approaches. Applied to stock prices, electricity demand, and retail sales — all with Indian data sources.",
+      "price": 7999,
+      "instructor_id": "i1a2b3c4-d5e6-7890-abcd-ef1234567898",
+      "instructor_name": "Vikram Bhat",
+      "duration": "6 weeks",
+      "level": "intermediate",
+      "thumbnail": "https://placehold.co/640x360/f97316/ffffff?text=Time+Series",
+      "students_enrolled": 3560,
+      "lessons": [
+        {
+          "id": "l1a00008-0000-0000-0000-000000000001",
+          "course_id": "c1a2b3c4-d5e6-7890-abcd-ef1234567808",
+          "title": "Time Series Fundamentals",
+          "description": "Trend, seasonality, stationarity, autocorrelation — the building blocks of any forecasting problem.",
+          "video_url": "https://videos.medhify.in/placeholder/ts-fundamentals.mp4",
+          "duration_minutes": 50,
+          "order_index": 1
+        },
+        {
+          "id": "l1a00008-0000-0000-0000-000000000002",
+          "course_id": "c1a2b3c4-d5e6-7890-abcd-ef1234567808",
+          "title": "ARIMA & SARIMA Models",
+          "description": "Fit classical statistical models, tune p/d/q parameters, and evaluate forecast accuracy.",
+          "video_url": "https://videos.medhify.in/placeholder/ts-arima.mp4",
+          "duration_minutes": 65,
+          "order_index": 2
+        },
+        {
+          "id": "l1a00008-0000-0000-0000-000000000003",
+          "course_id": "c1a2b3c4-d5e6-7890-abcd-ef1234567808",
+          "title": "Facebook Prophet for Business Forecasting",
+          "description": "Use Prophet's intuitive API to handle holidays, special events, and multiple seasonalities.",
+          "video_url": "https://videos.medhify.in/placeholder/ts-prophet.mp4",
+          "duration_minutes": 55,
+          "order_index": 3
+        },
+        {
+          "id": "l1a00008-0000-0000-0000-000000000004",
+          "course_id": "c1a2b3c4-d5e6-7890-abcd-ef1234567808",
+          "title": "LSTM Networks for Sequence Prediction",
+          "description": "Apply deep learning to time series and beat classical baselines on BSE Sensex data.",
+          "video_url": "https://videos.medhify.in/placeholder/ts-lstm.mp4",
+          "duration_minutes": 80,
+          "order_index": 4
+        },
+        {
+          "id": "l1a00008-0000-0000-0000-000000000005",
+          "course_id": "c1a2b3c4-d5e6-7890-abcd-ef1234567808",
+          "title": "Anomaly Detection in Time Series",
+          "description": "Detect equipment failures and fraud in sensor data using statistical and ML approaches.",
+          "video_url": "https://videos.medhify.in/placeholder/ts-anomaly.mp4",
+          "duration_minutes": 60,
+          "order_index": 5
+        },
+        {
+          "id": "l1a00008-0000-0000-0000-000000000006",
+          "course_id": "c1a2b3c4-d5e6-7890-abcd-ef1234567808",
+          "title": "Capstone: Electricity Demand Forecasting",
+          "description": "Forecast next-day electricity load for a state grid using DISCOM data from India.",
+          "video_url": "https://videos.medhify.in/placeholder/ts-capstone.mp4",
+          "duration_minutes": 85,
+          "order_index": 6
+        }
+      ]
+    },
+    {
+      "id": "c1a2b3c4-d5e6-7890-abcd-ef1234567809",
+      "title": "Reinforcement Learning",
+      "description": "Teach agents to make decisions through reward and punishment. From Q-Learning and DQN to Proximal Policy Optimisation, you will train agents to play games, trade stocks, and control robots using OpenAI Gym.",
+      "price": 12999,
+      "instructor_id": "i1a2b3c4-d5e6-7890-abcd-ef1234567899",
+      "instructor_name": "Siddharth Rao",
+      "duration": "9 weeks",
+      "level": "advanced",
+      "thumbnail": "https://placehold.co/640x360/ef4444/ffffff?text=Reinforcement+Learning",
+      "students_enrolled": 1890,
+      "lessons": [
+        {
+          "id": "l1a00009-0000-0000-0000-000000000001",
+          "course_id": "c1a2b3c4-d5e6-7890-abcd-ef1234567809",
+          "title": "Markov Decision Processes",
+          "description": "Formalise sequential decision problems with states, actions, transitions, and rewards.",
+          "video_url": "https://videos.medhify.in/placeholder/rl-mdp.mp4",
+          "duration_minutes": 55,
+          "order_index": 1
+        },
+        {
+          "id": "l1a00009-0000-0000-0000-000000000002",
+          "course_id": "c1a2b3c4-d5e6-7890-abcd-ef1234567809",
+          "title": "Q-Learning & SARSA",
+          "description": "Implement tabular RL algorithms and watch an agent learn to navigate a grid world.",
+          "video_url": "https://videos.medhify.in/placeholder/rl-qlearning.mp4",
+          "duration_minutes": 70,
+          "order_index": 2
+        },
+        {
+          "id": "l1a00009-0000-0000-0000-000000000003",
+          "course_id": "c1a2b3c4-d5e6-7890-abcd-ef1234567809",
+          "title": "Deep Q-Networks (DQN)",
+          "description": "Use neural networks as Q-function approximators and train an agent to play Atari games.",
+          "video_url": "https://videos.medhify.in/placeholder/rl-dqn.mp4",
+          "duration_minutes": 85,
+          "order_index": 3
+        },
+        {
+          "id": "l1a00009-0000-0000-0000-000000000004",
+          "course_id": "c1a2b3c4-d5e6-7890-abcd-ef1234567809",
+          "title": "Policy Gradient Methods",
+          "description": "Optimise the policy directly with REINFORCE and understand the variance-bias trade-off.",
+          "video_url": "https://videos.medhify.in/placeholder/rl-policy-gradient.mp4",
+          "duration_minutes": 75,
+          "order_index": 4
+        },
+        {
+          "id": "l1a00009-0000-0000-0000-000000000005",
+          "course_id": "c1a2b3c4-d5e6-7890-abcd-ef1234567809",
+          "title": "Proximal Policy Optimisation (PPO)",
+          "description": "Train stable, high-performance policies using Stable-Baselines3 and custom environments.",
+          "video_url": "https://videos.medhify.in/placeholder/rl-ppo.mp4",
+          "duration_minutes": 80,
+          "order_index": 5
+        },
+        {
+          "id": "l1a00009-0000-0000-0000-000000000006",
+          "course_id": "c1a2b3c4-d5e6-7890-abcd-ef1234567809",
+          "title": "RL for Algorithmic Trading",
+          "description": "Apply PPO to a NSE stock trading environment and backtest your learned strategy.",
+          "video_url": "https://videos.medhify.in/placeholder/rl-trading.mp4",
+          "duration_minutes": 90,
+          "order_index": 6
+        },
+        {
+          "id": "l1a00009-0000-0000-0000-000000000007",
+          "course_id": "c1a2b3c4-d5e6-7890-abcd-ef1234567809",
+          "title": "Capstone: Self-Driving Car Simulation",
+          "description": "Train a PPO agent to drive a car in the CARLA simulator without hitting obstacles.",
+          "video_url": "https://videos.medhify.in/placeholder/rl-capstone.mp4",
+          "duration_minutes": 100,
+          "order_index": 7
+        }
+      ]
+    },
+    {
+      "id": "c1a2b3c4-d5e6-7890-abcd-ef1234567810",
+      "title": "MLOps & Model Deployment",
+      "description": "Take ML models from Jupyter notebooks to scalable production systems. Learn CI/CD for ML, model versioning with MLflow, containerisation with Docker, orchestration with Kubernetes, and monitoring with Evidently AI.",
+      "price": 11499,
+      "instructor_id": "i1a2b3c4-d5e6-7890-abcd-ef1234567900",
+      "instructor_name": "Neha Gupta",
+      "duration": "7 weeks",
+      "level": "advanced",
+      "thumbnail": "https://placehold.co/640x360/64748b/ffffff?text=MLOps",
+      "students_enrolled": 4310,
+      "lessons": [
+        {
+          "id": "l1a00010-0000-0000-0000-000000000001",
+          "course_id": "c1a2b3c4-d5e6-7890-abcd-ef1234567810",
+          "title": "The ML Production Gap",
+          "description": "Why 87% of models never reach production — and the cultural, tooling, and process fixes.",
+          "video_url": "https://videos.medhify.in/placeholder/mlops-intro.mp4",
+          "duration_minutes": 35,
+          "order_index": 1
+        },
+        {
+          "id": "l1a00010-0000-0000-0000-000000000002",
+          "course_id": "c1a2b3c4-d5e6-7890-abcd-ef1234567810",
+          "title": "Experiment Tracking with MLflow",
+          "description": "Log runs, compare experiments, and register models with the MLflow Model Registry.",
+          "video_url": "https://videos.medhify.in/placeholder/mlops-mlflow.mp4",
+          "duration_minutes": 60,
+          "order_index": 2
+        },
+        {
+          "id": "l1a00010-0000-0000-0000-000000000003",
+          "course_id": "c1a2b3c4-d5e6-7890-abcd-ef1234567810",
+          "title": "Containerising Models with Docker",
+          "description": "Package your FastAPI model server into a Docker image and run it locally and in the cloud.",
+          "video_url": "https://videos.medhify.in/placeholder/mlops-docker.mp4",
+          "duration_minutes": 70,
+          "order_index": 3
+        },
+        {
+          "id": "l1a00010-0000-0000-0000-000000000004",
+          "course_id": "c1a2b3c4-d5e6-7890-abcd-ef1234567810",
+          "title": "CI/CD Pipelines for ML with GitHub Actions",
+          "description": "Automate testing, retraining, and deployment whenever new training data arrives.",
+          "video_url": "https://videos.medhify.in/placeholder/mlops-cicd.mp4",
+          "duration_minutes": 75,
+          "order_index": 4
+        },
+        {
+          "id": "l1a00010-0000-0000-0000-000000000005",
+          "course_id": "c1a2b3c4-d5e6-7890-abcd-ef1234567810",
+          "title": "Model Monitoring & Data Drift Detection",
+          "description": "Detect when your model degrades in production using Evidently AI dashboards.",
+          "video_url": "https://videos.medhify.in/placeholder/mlops-monitoring.mp4",
+          "duration_minutes": 65,
+          "order_index": 5
+        },
+        {
+          "id": "l1a00010-0000-0000-0000-000000000006",
+          "course_id": "c1a2b3c4-d5e6-7890-abcd-ef1234567810",
+          "title": "Deploying on AWS SageMaker",
+          "description": "Use SageMaker Pipelines to train, evaluate, and deploy models at enterprise scale.",
+          "video_url": "https://videos.medhify.in/placeholder/mlops-sagemaker.mp4",
+          "duration_minutes": 80,
+          "order_index": 6
+        },
+        {
+          "id": "l1a00010-0000-0000-0000-000000000007",
+          "course_id": "c1a2b3c4-d5e6-7890-abcd-ef1234567810",
+          "title": "Capstone: End-to-End ML Platform",
+          "description": "Build a complete MLOps platform — from raw data to A/B-tested production model — in one project.",
+          "video_url": "https://videos.medhify.in/placeholder/mlops-capstone.mp4",
+          "duration_minutes": 105,
+          "order_index": 7
+        }
+      ]
+    },
+    {
+      "id": "c1a2b3c4-d5e6-7890-abcd-ef1234567811",
+      "title": "Generative AI with Diffusion Models",
+      "description": "Create images, audio, and video from text prompts. Understand the mathematics of diffusion, fine-tune Stable Diffusion on custom datasets, and build AI art tools. Covers ControlNet, LoRA, and inpainting.",
+      "price": 13499,
+      "instructor_id": "i1a2b3c4-d5e6-7890-abcd-ef1234567894",
+      "instructor_name": "Divya Krishnamurthy",
+      "duration": "6 weeks",
+      "level": "advanced",
+      "thumbnail": "https://placehold.co/640x360/a855f7/ffffff?text=Generative+AI",
+      "students_enrolled": 5820,
+      "lessons": [
+        {
+          "id": "l1a00011-0000-0000-0000-000000000001",
+          "course_id": "c1a2b3c4-d5e6-7890-abcd-ef1234567811",
+          "title": "Introduction to Generative Models",
+          "description": "Survey GANs, VAEs, and diffusion models — what changed and why diffusion won.",
+          "video_url": "https://videos.medhify.in/placeholder/genai-intro.mp4",
+          "duration_minutes": 45,
+          "order_index": 1
+        },
+        {
+          "id": "l1a00011-0000-0000-0000-000000000002",
+          "course_id": "c1a2b3c4-d5e6-7890-abcd-ef1234567811",
+          "title": "Diffusion Models: Forward & Reverse Process",
+          "description": "Understand the score-matching objective and DDPM schedule with minimal maths.",
+          "video_url": "https://videos.medhify.in/placeholder/genai-diffusion.mp4",
+          "duration_minutes": 70,
+          "order_index": 2
+        },
+        {
+          "id": "l1a00011-0000-0000-0000-000000000003",
+          "course_id": "c1a2b3c4-d5e6-7890-abcd-ef1234567811",
+          "title": "Text-to-Image with Stable Diffusion",
+          "description": "Generate stunning images with prompt engineering tricks, negative prompts, and samplers.",
+          "video_url": "https://videos.medhify.in/placeholder/genai-sd.mp4",
+          "duration_minutes": 60,
+          "order_index": 3
+        },
+        {
+          "id": "l1a00011-0000-0000-0000-000000000004",
+          "course_id": "c1a2b3c4-d5e6-7890-abcd-ef1234567811",
+          "title": "Fine-tuning with DreamBooth & LoRA",
+          "description": "Teach Stable Diffusion to generate your face or a custom product with just 20 images.",
+          "video_url": "https://videos.medhify.in/placeholder/genai-lora.mp4",
+          "duration_minutes": 85,
+          "order_index": 4
+        },
+        {
+          "id": "l1a00011-0000-0000-0000-000000000005",
+          "course_id": "c1a2b3c4-d5e6-7890-abcd-ef1234567811",
+          "title": "ControlNet & Guided Generation",
+          "description": "Control image composition using depth maps, pose estimation, and edge detection.",
+          "video_url": "https://videos.medhify.in/placeholder/genai-controlnet.mp4",
+          "duration_minutes": 65,
+          "order_index": 5
+        },
+        {
+          "id": "l1a00011-0000-0000-0000-000000000006",
+          "course_id": "c1a2b3c4-d5e6-7890-abcd-ef1234567811",
+          "title": "Capstone: AI Avatar Generator for LinkedIn",
+          "description": "Build a web app that generates professional avatar photos from casual selfies.",
+          "video_url": "https://videos.medhify.in/placeholder/genai-capstone.mp4",
+          "duration_minutes": 95,
+          "order_index": 6
+        }
+      ]
+    },
+    {
+      "id": "c1a2b3c4-d5e6-7890-abcd-ef1234567812",
+      "title": "AI Ethics & Responsible AI",
+      "description": "Understand the societal implications of AI systems — bias, fairness, explainability, and privacy. Learn to audit models for discrimination, apply differential privacy, and comply with India's DPDP Act.",
+      "price": 5499,
+      "instructor_id": "i1a2b3c4-d5e6-7890-abcd-ef1234567895",
+      "instructor_name": "Sneha Iyer",
+      "duration": "3 weeks",
+      "level": "beginner",
+      "thumbnail": "https://placehold.co/640x360/14b8a6/ffffff?text=AI+Ethics",
+      "students_enrolled": 7130,
+      "lessons": [
+        {
+          "id": "l1a00012-0000-0000-0000-000000000001",
+          "course_id": "c1a2b3c4-d5e6-7890-abcd-ef1234567812",
+          "title": "Algorithmic Bias & Fairness",
+          "description": "Discover real-world cases where AI systems discriminated — and how to detect and fix them.",
+          "video_url": "https://videos.medhify.in/placeholder/ethics-bias.mp4",
+          "duration_minutes": 50,
+          "order_index": 1
+        },
+        {
+          "id": "l1a00012-0000-0000-0000-000000000002",
+          "course_id": "c1a2b3c4-d5e6-7890-abcd-ef1234567812",
+          "title": "Explainable AI with SHAP & LIME",
+          "description": "Open the black box — generate feature importance explanations for any ML model.",
+          "video_url": "https://videos.medhify.in/placeholder/ethics-xai.mp4",
+          "duration_minutes": 65,
+          "order_index": 2
+        },
+        {
+          "id": "l1a00012-0000-0000-0000-000000000003",
+          "course_id": "c1a2b3c4-d5e6-7890-abcd-ef1234567812",
+          "title": "Privacy-Preserving ML",
+          "description": "Apply differential privacy and federated learning to train models without exposing user data.",
+          "video_url": "https://videos.medhify.in/placeholder/ethics-privacy.mp4",
+          "duration_minutes": 60,
+          "order_index": 3
+        },
+        {
+          "id": "l1a00012-0000-0000-0000-000000000004",
+          "course_id": "c1a2b3c4-d5e6-7890-abcd-ef1234567812",
+          "title": "India's DPDP Act & AI Governance",
+          "description": "Navigate the Digital Personal Data Protection Act and what it means for AI products in India.",
+          "video_url": "https://videos.medhify.in/placeholder/ethics-dpdp.mp4",
+          "duration_minutes": 55,
+          "order_index": 4
+        },
+        {
+          "id": "l1a00012-0000-0000-0000-000000000005",
+          "course_id": "c1a2b3c4-d5e6-7890-abcd-ef1234567812",
+          "title": "Capstone: Fairness Audit of a Loan Model",
+          "description": "Audit a credit-scoring model for gender and caste bias using Fairlearn and propose fixes.",
+          "video_url": "https://videos.medhify.in/placeholder/ethics-capstone.mp4",
+          "duration_minutes": 75,
+          "order_index": 5
+        }
+      ]
+    },
+    {
+      "id": "c1a2b3c4-d5e6-7890-abcd-ef1234567813",
+      "title": "Agentic AI: Building Autonomous Agents",
+      "description": "Build AI systems that plan, use tools, and execute multi-step tasks autonomously. Implement ReAct, tool use, memory, and multi-agent workflows with LangGraph and the Claude API. The future of AI is agentic.",
+      "price": 14999,
+      "instructor_id": "i1a2b3c4-d5e6-7890-abcd-ef1234567896",
+      "instructor_name": "Karthik Subramaniam",
+      "duration": "6 weeks",
+      "level": "advanced",
+      "thumbnail": "https://placehold.co/640x360/0ea5e9/ffffff?text=Agentic+AI",
+      "students_enrolled": 3280,
+      "lessons": [
+        {
+          "id": "l1a00013-0000-0000-0000-000000000001",
+          "course_id": "c1a2b3c4-d5e6-7890-abcd-ef1234567813",
+          "title": "What Makes an Agent?",
+          "description": "The perception-reasoning-action loop and how LLMs fit into agentic pipelines.",
+          "video_url": "https://videos.medhify.in/placeholder/agent-intro.mp4",
+          "duration_minutes": 40,
+          "order_index": 1
+        },
+        {
+          "id": "l1a00013-0000-0000-0000-000000000002",
+          "course_id": "c1a2b3c4-d5e6-7890-abcd-ef1234567813",
+          "title": "ReAct Pattern & Tool Use",
+          "description": "Implement Reason-Act loops that let an LLM search the web, query databases, and run code.",
+          "video_url": "https://videos.medhify.in/placeholder/agent-react.mp4",
+          "duration_minutes": 75,
+          "order_index": 2
+        },
+        {
+          "id": "l1a00013-0000-0000-0000-000000000003",
+          "course_id": "c1a2b3c4-d5e6-7890-abcd-ef1234567813",
+          "title": "Agent Memory: Short-Term & Long-Term",
+          "description": "Give agents episodic and semantic memory using vector stores and summarisation.",
+          "video_url": "https://videos.medhify.in/placeholder/agent-memory.mp4",
+          "duration_minutes": 65,
+          "order_index": 3
+        },
+        {
+          "id": "l1a00013-0000-0000-0000-000000000004",
+          "course_id": "c1a2b3c4-d5e6-7890-abcd-ef1234567813",
+          "title": "Multi-Agent Workflows with LangGraph",
+          "description": "Orchestrate specialist agents — researcher, coder, critic — that collaborate to solve complex tasks.",
+          "video_url": "https://videos.medhify.in/placeholder/agent-multiagent.mp4",
+          "duration_minutes": 85,
+          "order_index": 4
+        },
+        {
+          "id": "l1a00013-0000-0000-0000-000000000005",
+          "course_id": "c1a2b3c4-d5e6-7890-abcd-ef1234567813",
+          "title": "Safety & Guardrails for Agents",
+          "description": "Prevent prompt injection, runaway costs, and harmful actions in production agents.",
+          "video_url": "https://videos.medhify.in/placeholder/agent-safety.mp4",
+          "duration_minutes": 55,
+          "order_index": 5
+        },
+        {
+          "id": "l1a00013-0000-0000-0000-000000000006",
+          "course_id": "c1a2b3c4-d5e6-7890-abcd-ef1234567813",
+          "title": "Capstone: AI Research Assistant for Startups",
+          "description": "Build an autonomous agent that researches competitors, drafts reports, and sends email summaries.",
+          "video_url": "https://videos.medhify.in/placeholder/agent-capstone.mp4",
+          "duration_minutes": 100,
+          "order_index": 6
+        }
+      ]
+    },
+    {
+      "id": "c1a2b3c4-d5e6-7890-abcd-ef1234567814",
+      "title": "Mathematics for Machine Learning",
+      "description": "Build the mathematical intuition missing from most ML courses. Covers linear algebra, calculus, probability, and statistics through the lens of algorithms you will actually use — no abstract proofs, all applied.",
+      "price": 5999,
+      "instructor_id": "i1a2b3c4-d5e6-7890-abcd-ef1234567891",
+      "instructor_name": "Arjun Sharma",
+      "duration": "5 weeks",
+      "level": "beginner",
+      "thumbnail": "https://placehold.co/640x360/22c55e/ffffff?text=Math+for+ML",
+      "students_enrolled": 6490,
+      "lessons": [
+        {
+          "id": "l1a00014-0000-0000-0000-000000000001",
+          "course_id": "c1a2b3c4-d5e6-7890-abcd-ef1234567814",
+          "title": "Linear Algebra Essentials",
+          "description": "Vectors, matrices, dot products, eigenvalues — and why PCA and neural networks need them.",
+          "video_url": "https://videos.medhify.in/placeholder/math-linalg.mp4",
+          "duration_minutes": 70,
+          "order_index": 1
+        },
+        {
+          "id": "l1a00014-0000-0000-0000-000000000002",
+          "course_id": "c1a2b3c4-d5e6-7890-abcd-ef1234567814",
+          "title": "Calculus & Optimisation",
+          "description": "Derivatives, gradients, chain rule — how gradient descent actually minimises a loss function.",
+          "video_url": "https://videos.medhify.in/placeholder/math-calculus.mp4",
+          "duration_minutes": 65,
+          "order_index": 2
+        },
+        {
+          "id": "l1a00014-0000-0000-0000-000000000003",
+          "course_id": "c1a2b3c4-d5e6-7890-abcd-ef1234567814",
+          "title": "Probability & Bayes' Theorem",
+          "description": "Random variables, distributions, conditional probability, and why Naive Bayes works.",
+          "video_url": "https://videos.medhify.in/placeholder/math-probability.mp4",
+          "duration_minutes": 60,
+          "order_index": 3
+        },
+        {
+          "id": "l1a00014-0000-0000-0000-000000000004",
+          "course_id": "c1a2b3c4-d5e6-7890-abcd-ef1234567814",
+          "title": "Statistics for Model Evaluation",
+          "description": "Confidence intervals, p-values, and A/B testing — the stats every ML engineer must know.",
+          "video_url": "https://videos.medhify.in/placeholder/math-stats.mp4",
+          "duration_minutes": 55,
+          "order_index": 4
+        },
+        {
+          "id": "l1a00014-0000-0000-0000-000000000005",
+          "course_id": "c1a2b3c4-d5e6-7890-abcd-ef1234567814",
+          "title": "Information Theory & Entropy",
+          "description": "Entropy, KL divergence, and cross-entropy loss — the mathematical heart of deep learning.",
+          "video_url": "https://videos.medhify.in/placeholder/math-info-theory.mp4",
+          "duration_minutes": 50,
+          "order_index": 5
+        },
+        {
+          "id": "l1a00014-0000-0000-0000-000000000006",
+          "course_id": "c1a2b3c4-d5e6-7890-abcd-ef1234567814",
+          "title": "Capstone: Derive Backpropagation by Hand",
+          "description": "Walk through the full forward and backward pass of a two-layer network with pencil and paper.",
+          "video_url": "https://videos.medhify.in/placeholder/math-capstone.mp4",
+          "duration_minutes": 75,
+          "order_index": 6
+        }
+      ]
+    },
+    {
+      "id": "c1a2b3c4-d5e6-7890-abcd-ef1234567815",
+      "title": "Graph Neural Networks",
+      "description": "Learn to apply deep learning to graph-structured data — social networks, molecular compounds, knowledge graphs, and fraud detection. Covers GCN, GAT, GraphSAGE, and Message Passing Networks using PyTorch Geometric.",
+      "price": 12499,
+      "instructor_id": "i1a2b3c4-d5e6-7890-abcd-ef1234567899",
+      "instructor_name": "Siddharth Rao",
+      "duration": "7 weeks",
+      "level": "advanced",
+      "thumbnail": "https://placehold.co/640x360/d946ef/ffffff?text=Graph+Neural+Networks",
+      "students_enrolled": 1540,
+      "lessons": [
+        {
+          "id": "l1a00015-0000-0000-0000-000000000001",
+          "course_id": "c1a2b3c4-d5e6-7890-abcd-ef1234567815",
+          "title": "Graph Theory for ML Engineers",
+          "description": "Nodes, edges, adjacency matrices, graph Laplacians — the language of graph learning.",
+          "video_url": "https://videos.medhify.in/placeholder/gnn-graph-theory.mp4",
+          "duration_minutes": 50,
+          "order_index": 1
+        },
+        {
+          "id": "l1a00015-0000-0000-0000-000000000002",
+          "course_id": "c1a2b3c4-d5e6-7890-abcd-ef1234567815",
+          "title": "Graph Convolutional Networks (GCN)",
+          "description": "Aggregate neighbour information with spectral convolutions and classify nodes in citation graphs.",
+          "video_url": "https://videos.medhify.in/placeholder/gnn-gcn.mp4",
+          "duration_minutes": 70,
+          "order_index": 2
+        },
+        {
+          "id": "l1a00015-0000-0000-0000-000000000003",
+          "course_id": "c1a2b3c4-d5e6-7890-abcd-ef1234567815",
+          "title": "Graph Attention Networks (GAT)",
+          "description": "Learn to weight neighbours differently using attention mechanisms for better node embeddings.",
+          "video_url": "https://videos.medhify.in/placeholder/gnn-gat.mp4",
+          "duration_minutes": 65,
+          "order_index": 3
+        },
+        {
+          "id": "l1a00015-0000-0000-0000-000000000004",
+          "course_id": "c1a2b3c4-d5e6-7890-abcd-ef1234567815",
+          "title": "Link Prediction & Graph Generation",
+          "description": "Predict missing edges in knowledge graphs and generate molecules with graph VAEs.",
+          "video_url": "https://videos.medhify.in/placeholder/gnn-link-pred.mp4",
+          "duration_minutes": 75,
+          "order_index": 4
+        },
+        {
+          "id": "l1a00015-0000-0000-0000-000000000005",
+          "course_id": "c1a2b3c4-d5e6-7890-abcd-ef1234567815",
+          "title": "Fraud Detection with GNNs",
+          "description": "Build a fraud detection system on UPI transaction graphs — a critical problem for Indian fintech.",
+          "video_url": "https://videos.medhify.in/placeholder/gnn-fraud.mp4",
+          "duration_minutes": 85,
+          "order_index": 5
+        },
+        {
+          "id": "l1a00015-0000-0000-0000-000000000006",
+          "course_id": "c1a2b3c4-d5e6-7890-abcd-ef1234567815",
+          "title": "Scaling GNNs to Billion-Edge Graphs",
+          "description": "Use GraphSAGE mini-batch sampling and distributed training to handle web-scale graphs.",
+          "video_url": "https://videos.medhify.in/placeholder/gnn-scale.mp4",
+          "duration_minutes": 70,
+          "order_index": 6
+        },
+        {
+          "id": "l1a00015-0000-0000-0000-000000000007",
+          "course_id": "c1a2b3c4-d5e6-7890-abcd-ef1234567815",
+          "title": "Capstone: Drug-Drug Interaction Predictor",
+          "description": "Predict dangerous drug combinations using a knowledge graph and GNN — a real healthcare use case.",
+          "video_url": "https://videos.medhify.in/placeholder/gnn-capstone.mp4",
+          "duration_minutes": 95,
+          "order_index": 7
+        }
+      ]
+    }
+  ]
+}
